@@ -59,7 +59,7 @@ A deck that only works as long as nobody checks isn't a strong deck. It's a dela
 
 At the earliest stages, nobody expects a finished company. What investors look for is evidence that the founders have done real work on the road, not just rehearsed for the audience at the end of it.
 
-That usually means things like customer discovery with real people who have the problem, letters of intent or pilots with named customers, early revenue even when it's small, a team whose experience connects to the problem ([the team slide is often where this shows first](https://ventureready.ai/blog/what-investors-read-on-your-team-slide)), and projections built from drivers rather than wishes ([a method, not a prophecy](https://ventureready.ai/blog/your-sales-projections-arent-a-prophecy)).
+That usually means things like customer discovery with real people who have the problem, letters of intent or pilots with named customers, early revenue if you have any, a team whose experience connects to the problem ([the team slide is often where this shows first](https://ventureready.ai/blog/what-investors-read-on-your-team-slide)), and projections built from drivers rather than wishes ([a method, not a prophecy](https://ventureready.ai/blog/your-sales-projections-arent-a-prophecy)).
 
 None of that is produced in a slide editor. It's produced in customer calls, sales conversations, and the unglamorous work between investor meetings. The deck's job is to show it clearly once it exists.
 
@@ -71,7 +71,7 @@ Here's a quick test. Hand your deck to someone sharp who doesn't know your compa
 
 If they ask *"What does this mean?"* or *"Wait, who's the customer?"*, you have a deck problem. The substance may be there, but the story isn't making it visible, and that's very fixable.
 
-If they ask *"Has anyone actually paid for this?"* or *"How do you know customers want it?"*, you have a substance problem. No amount of design will answer those questions. The answer is more evidence, and the place to get it is outside the deck.
+If they ask *"How do you know customers want this?"*, that's a question the deck can't answer for you. Customer conversations, pilots, and letters of intent can. You don't need revenue to have a good answer, and plenty of strong early companies don't have any yet. But if the honest answer is "we haven't really asked," you have a substance problem, and no amount of design will fix it. The place to fix it is outside the deck.
 
 Most companies have a little of both. The mistake is treating a substance problem as a deck problem, because it feels faster to fix.
 
